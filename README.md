@@ -1,3 +1,11 @@
+* Updating Node Modules in React
+
+To update your project’s node modules to the latest versions allowed by your current package.json:
+
+Run the following command in your visual studio code cmd:
+
+npm update
+
 * Running JSON Server
 
 Before starting the application, you need to run the JSON Server. This simulates a backend API using the db.json file.
